@@ -1,0 +1,8 @@
+# outputs and inputs (keep papers out of the repo)
+*.pdf
+markdown/
+sample_output/
+pdf2md_log.csv
+__pycache__/
+*.pyc
+.venv/

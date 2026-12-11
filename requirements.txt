@@ -1,0 +1,7 @@
+# Core (default engine): fast, CPU-only, no model downloads at run time
+pymupdf4llm>=2.2
+pymupdf-layout>=2.2
+# Optional: HTML output (--html)
+markdown>=3.5
+# Optional second engine (--engine docling), ~2 GB with PyTorch, models download on first use:
+# docling>=2.150
